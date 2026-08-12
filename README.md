@@ -1,0 +1,2 @@
+# WiFi-Gratis-Portal-de-Concientizaci-n-sobre-Redes-Abiertas
+Proyecto educativo basado en NodeMCU ESP8266 que simula un punto de acceso WiFi abierto (WiFi Gratis) con un portal cautivo que, al conectarse, muestra un mensaje de concientización sobre los riesgos de usar redes públicas sin protección. Incluye una pantalla OLED SSD1306 que muestra en tiempo real la cantidad de dispositivos conectados.
