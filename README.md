@@ -159,3 +159,5 @@ Al abrir cualquier navegador tras conectarse, se muestra una página con estilo 
 ## 🙌 Créditos
 
 Desarrollado como herramienta de concientización en seguridad de redes WiFi.
+### ☕ Si deseas ayudarme a seguir creando apoyame : 
+https://ko-fi.com/rocurun
